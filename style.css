@@ -1,0 +1,76 @@
+/* GENERAL STYLE */
+body {
+    background: #fdfbf7;
+    margin: 0;
+    font-family: "Georgia", serif;
+    color: #333;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 800px;
+    padding: 20px;
+    margin: auto;
+    background: #ffffff;
+    border: 1px solid #ccc;
+    margin-top: 30px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.08);
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 2.8rem;
+    margin-bottom: 5px;
+    letter-spacing: 1px;
+}
+
+.tagline {
+    font-size: 1.1rem;
+    color: #555;
+    font-style: italic;
+}
+
+/* SECTIONS */
+section {
+    margin: 40px 0;
+}
+
+h2 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+    border-left: 4px solid #555;
+    padding-left: 8px;
+}
+
+/* SKILLS */
+.skill-list {
+    list-style: circle;
+    margin-left: 20px;
+    line-height: 1.6rem;
+}
+
+/* PROJECTS */
+.project {
+    margin-bottom: 20px;
+    padding-left: 10px;
+    border-left: 3px solid #ccc;
+}
+
+.project h3 {
+    margin: 0;
+    font-size: 1.3rem;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 10px 0;
+    margin-top: 20px;
+    font-size: 0.9rem;
+    color: #666;
+}
